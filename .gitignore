@@ -1,0 +1,36 @@
+# 節目資料夾：影音、逐字稿、嘉賓文件、剪輯紀錄，一律不上傳
+/歐職大喇叭-影音文件/
+
+# 影音與字幕／逐字稿（任何位置）
+*.mp3
+*.mp4
+*.m4a
+*.wav
+*.f32
+*.mov
+*.aac
+*.flac
+*.srt
+*.vtt
+*.tsv
+transcript/
+_work/
+
+# 第三方設計範本（需自行放入，不公開散布）
+*.pptx
+*.potx
+/_templates/social_creatives/*.png
+
+# 可能含個資的文件
+*.docx
+*.pdf
+
+# 本機設定、密鑰、快取
+.env
+.env.*
+.claude/settings.local.json
+*.db
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

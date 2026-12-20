@@ -1,0 +1,51 @@
+{
+  "_source": "Measured from assets/deck_template.pptx (host-deck slides). See template_analysis.md for how each value is used. Regenerate if the template changes.",
+  "canvas": { "width_in": 13.333, "height_in": 7.5, "ratio": "16:9" },
+  "colors": {
+    "primary": "7030A0",
+    "secondary": "B25EEF",
+    "deep": "8D0695",
+    "gradient_top_to_bottom": ["8C26AC", "A231C1", "CC84E0"],
+    "closing_accents": ["9702A7", "C437D3"],
+    "dark_overlay": "363339",
+    "light_neutral": "E8E8E6",
+    "text": "000000",
+    "text_on_primary": "FFFFFF",
+    "inline_emphasis": "FF0000",
+    "chart_series": ["7030A0", "B25EEF", "8D0695", "C437D3", "A5A5A5"]
+  },
+  "fonts": { "latin": "Arial", "ea": "微软雅黑" },
+  "sizes_pt": {
+    "cover_title_cjk": 115,
+    "cover_title_latin": 60,
+    "band_eyebrow": 32,
+    "hero_name": 44,
+    "slide_headline": 32,
+    "big_stat": 54,
+    "big_stat_long": 46,
+    "section_pill": 32,
+    "chart_slide_title": 24,
+    "body": 16,
+    "body_large": 18,
+    "caption": 14,
+    "source_note": 10,
+    "closing_tagline": 48
+  },
+  "spacing_in": {
+    "title_x": 0.52,
+    "title_y": 0.30,
+    "content_left": 0.55,
+    "content_right_edge": 12.8,
+    "content_bottom_limit": 6.95,
+    "footer_top": 7.09,
+    "source_note_y": 6.80
+  },
+  "rules": [
+    "Content never crosses y=6.95in: the footer bar owns 7.09-7.53in on footer layouts.",
+    "Primary colour carries structure (bands, pills, headings, big numbers); body text stays black on white.",
+    "Inline emphasis inside body copy uses inline_emphasis, sparingly (one phrase per paragraph at most).",
+    "Charts use chart_series in order, never Office default blue/orange.",
+    "Titles and pills bold; body regular. No all-caps styling.",
+    "Wide tracking in the template is typed spaces between CJK characters; do not add spaces inside Latin words."
+  ]
+}

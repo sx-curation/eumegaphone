@@ -1,0 +1,23 @@
+{
+  "skill_name": "branded-deck",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create a 10-12 slide campaign strategy deck for our Q4 phone launch in Europe. Priority markets DE, FR, IT, ES, PL. Last launch: short video had a 31% store-visit rate, image posts 9%. We want to go creator-first and sync with retail demo days. Budget ask TBD.",
+      "expected_output": "English deck built from template slides: cover, agenda, dividers, stats, recoloured chart, text insight, composed pillars slide, milestone arc, closing. No template residue; placeholders listed.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Turn these notes into a short strategy deck for the leadership meeting on Monday: brand awareness flat YoY, consideration up 4 pts, social share of voice 18% vs competitor 27%. Recommendation: shift 30% of TV budget to creator partnerships, test in two markets first.",
+      "expected_output": "6-8 slide strategy deck; stats layout for the numbers, chart or comparison for share of voice, recommendation slide, closing with the ask.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I need a quick deck presenting our spring campaign creative to the retail partners: three key visuals (I'll drop the images in later), the timeline March to May, and what we need from stores.",
+      "expected_output": "Campaign deck using the creative triptych / insight + visuals layouts with clearly listed image placeholders, milestone arc for the timeline, section pill + closing.",
+      "files": []
+    }
+  ]
+}
